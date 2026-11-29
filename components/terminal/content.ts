@@ -5,24 +5,27 @@
 
 export const CONTENT = {
   BIO: `
-  Raghu - Data Engineer based in NYC
+  Raghu - Engagement Manager, Data & AI, based in NYC
   Pronounced like the pasta sauce, just with a different accent.
 
-  Currently working at HPN, setting up the data stack
-  for affordable housing.
+  Currently at MathCo, running delivery for a pharma
+  client's AI program.
 `,
 
   NOW: `
-  → Working at HPN on affordable housing data infrastructure
-  → Building with FastAPI, OpenRouter & Pinecone
-  → Exploring RAG patterns and LLM evaluations
+  → Leading delivery at MathCo for a pharma client's AI program
+  → Shipping analytics agents on Databricks
+  → Building evals to measure and improve LLM accuracy
 `,
 
   PROJECTS: `
   Projects I've worked on:
 
+  › analytics agent (MathCo)
+    Pharma analytics agent: ad hoc analysis from ~5 days to ~25 minutes
+
   › know-your-rights
-    Backend engine with RAG, built with FastAPI, OpenRouter & Pinecone
+    Bilingual legal-aid chatbot for immigrants, built with FastAPI & AWS
 
   › chatraghu
     This terminal! Next.js frontend with Python API backend
@@ -30,11 +33,12 @@ export const CONTENT = {
 `,
 
   SKILLS: `
-  Languages:    Python, SQL, TypeScript, JavaScript
-  Data:         dbt, BigQuery, Snowflake, Postgres, Pinecone
-  Backend:      FastAPI, Flask, Next.js
-  Infra:        GCP, Vercel, Docker, Redis
-  ML/AI:        RAG, LangChain, OpenRouter, Embeddings
+  Delivery:     Scoping, staffing, risk tracking, exec reporting
+  Languages:    Python, SQL, PySpark, TypeScript
+  Data:         Databricks, Snowflake, dbt, Airflow
+  Backend:      FastAPI, Next.js
+  Infra:        AWS, Vercel, Docker
+  ML/AI:        Agents, LLM evals, RAG
 `,
 
   CONTACT: `
@@ -45,6 +49,6 @@ export const CONTENT = {
 
   EDUCATION: `
   › MSc Data Science - Rochester Institute of Technology
-  › Previously: Micron (intern), Freshworks, Lynk, BankBazaar, DXC
+  › Previously: HPN, Micron (intern), Freshworks, Lynk, BankBazaar, DXC
 `,
 };
