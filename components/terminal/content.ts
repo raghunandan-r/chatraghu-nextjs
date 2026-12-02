@@ -21,11 +21,9 @@ export const CONTENT = {
   PROJECTS: `
   Projects I've worked on:
 
-  › analytics agent (MathCo)
-    Pharma analytics agent: ad hoc analysis from ~5 days to ~25 minutes
-
-  › know-your-rights
-    Bilingual legal-aid chatbot for immigrants, built with FastAPI & AWS
+  › knowledge-factory
+    Knowledge factory for analytics agents
+    raghunandan-r.github.io/knowledge-factory-fyi
 
   › chatraghu
     This terminal! Next.js frontend with Python API backend
